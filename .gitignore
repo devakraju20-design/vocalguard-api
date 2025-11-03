@@ -1,0 +1,47 @@
+# Create .gitignore for other files you don't want to track
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Audio files
+*.wav
+*.mp3
+*.mp4
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Output directories
+outputs/
+EOF
+
+# Stanalone Pycaches
+standalone_packages/torchvggish/__pycache__
+standalone_packages/torchvggish/torchvggish/__pycache__
+standalone_packages/torchvggish/vggish/__pycache__
